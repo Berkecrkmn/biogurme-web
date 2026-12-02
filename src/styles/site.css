@@ -110,3 +110,48 @@ body:has(.mobile-menu[open]) { overflow: hidden; }
 }
 
 .bio-footer { background-color: #e71c24; }
+
+.retailer-track {
+  --retailer-gap: clamp(2.25rem, 5vw, 5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--retailer-gap);
+  width: max-content;
+  min-width: 200%;
+  padding-inline: calc(var(--retailer-gap) / 2);
+  animation: retailer-marquee 20s linear infinite;
+}
+
+@keyframes retailer-marquee {
+  to { transform: translateX(-50%); }
+}
+
+.retailer-link { flex: none; }
+
+.retailer-logo {
+  display: block;
+  width: auto;
+  height: var(--retailer-logo-height);
+}
+
+.retailer-logo--macrocenter { --retailer-logo-height: clamp(1.375rem, 2.2vw, 1.875rem); }
+.retailer-logo--migros { --retailer-logo-height: clamp(1.625rem, 2.5vw, 2.125rem); }
+.retailer-logo--tazedirekt { --retailer-logo-height: clamp(2.0625rem, 3.05vw, 2.625rem); }
+
+@media (max-width: 48rem) {
+  .retailer-track { animation-duration: 14s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .retailer-track {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem clamp(1.5rem, 5vw, 5rem);
+    width: 100%;
+    min-width: 0;
+    padding-inline: 1.5rem;
+  }
+
+  .retailer-link[aria-hidden='true'] { display: none; }
+}

@@ -84,284 +84,213 @@
   </div>
 </div>
 
-<style>
-  /**
-     * @section Satis Noktalari - Sonsuz Dongu CSS Animasyonu
-     * @description Logoların soldan sağa kesintisiz kaymasını sağlar.
-     */
-  @keyframes marquee {
-    0% {
-      transform: translateX(0);
-    }
-
-    100% {
-      transform: translateX(-50%);
-    }
-  }
-
-  /* Masaüstü ekranlarda standart akış hızı (20 saniye) */
-  .animate-marquee {
-    display: flex;
-    width: max-content;
-    animation: marquee 20s linear infinite;
-  }
-
-  /* * Mobil ekranlarda (max-width: 768px / 48rem) ekran daraldığı için
-     * akış hızını 8 saniyeye düşürerek görsel dinamizmi koruyoruz.
-     */
-  @media (max-width: 48rem) {
-    .animate-marquee {
-      animation: marquee 14s linear infinite;
-    }
-  }
-</style>
-
-<section>
-  <div
-    class="relative bg-[linear-gradient(180deg,#00833E_0%,#65970C_100%)] pt-12"
-  >
+<!-- Logo kaynağı: https://www.migroskurumsal.com/medya/kurumsal-kimlik -->
+<section id="satis-noktalari-seridi" aria-label="Satış noktaları">
+  <div class="relative bg-[linear-gradient(180deg,#00833E_0%,#65970C_100%)] pt-12">
     <div
-      class="relative flex overflow-x-hidden group"
+      class="relative overflow-x-hidden"
       data-aos="fade-up"
       data-aos-duration="1000"
     >
-      <div
-        class="flex py-20 animate-marquee whitespace-nowrap gap-16 md:gap-20 items-center"
-      >
-        <div class="shrink-0">
-          <a
-            href="https://www.macrocenter.com.tr/arama?q=b%C5%9Fogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/macrobeyaz.webp"
-              alt="Makro Center"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="282"
-              height="36"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.migros.com.tr/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/migrosbeyaz.webp"
-              alt="Migros"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="237"
-              height="44"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.tazedirekt.com/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/tazedirektbeaz.webp"
-              alt="Taze Direkt"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="164"
-              height="72"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.macrocenter.com.tr/arama?q=b%C5%9Fogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/macrobeyaz.webp"
-              alt="Makro Center"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="282"
-              height="36"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.migros.com.tr/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/migrosbeyaz.webp"
-              alt="Migros"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="237"
-              height="44"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.tazedirekt.com/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/tazedirektbeaz.webp"
-              alt="Taze Direkt"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="164"
-              height="72"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.macrocenter.com.tr/arama?q=b%C5%9Fogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/macrobeyaz.webp"
-              alt="Makro Center"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="282"
-              height="36"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.migros.com.tr/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/migrosbeyaz.webp"
-              alt="Migros"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="237"
-              height="44"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.tazedirekt.com/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/tazedirektbeaz.webp"
-              alt="Taze Direkt"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="164"
-              height="72"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.macrocenter.com.tr/arama?q=b%C5%9Fogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/macrobeyaz.webp"
-              alt="Makro Center"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="282"
-              height="36"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.migros.com.tr/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/migrosbeyaz.webp"
-              alt="Migros"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="237"
-              height="44"
-              decoding="async"
-            />
-          </a>
-        </div>
-        <div class="shrink-0">
-          <a
-            href="https://www.tazedirekt.com/arama?q=biogurme"
-            target="_blank"
-            class="block hover:opacity-80 transition-opacity duration-300"
-            tabindex="-1"
-            aria-hidden="true"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/tazedirektbeaz.webp"
-              alt="Taze Direkt"
-              class="h-10 w-auto object-contain select-none transition-all duration-300"
-              loading="lazy"
-              width="164"
-              height="72"
-              decoding="async"
-            />
-          </a>
-        </div>
+      <div class="retailer-track animate-marquee py-20">
+        <a
+          href="https://www.macrocenter.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/images/macrocenter-white.svg"
+            alt="Macrocenter"
+            class="retailer-logo retailer-logo--macrocenter"
+            width="1024"
+            height="126"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.migros.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/images/migros-white.svg"
+            alt="Migros"
+            class="retailer-logo retailer-logo--migros"
+            width="1024"
+            height="204"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.tazedirekt.com/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/images/tazedirekt-white.svg"
+            alt="Taze Direkt"
+            class="retailer-logo retailer-logo--tazedirekt"
+            width="697"
+            height="306"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.macrocenter.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/macrocenter-white.svg"
+            alt="Macrocenter"
+            class="retailer-logo retailer-logo--macrocenter"
+            width="1024"
+            height="126"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.migros.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/migros-white.svg"
+            alt="Migros"
+            class="retailer-logo retailer-logo--migros"
+            width="1024"
+            height="204"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.tazedirekt.com/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/tazedirekt-white.svg"
+            alt="Taze Direkt"
+            class="retailer-logo retailer-logo--tazedirekt"
+            width="697"
+            height="306"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.macrocenter.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/macrocenter-white.svg"
+            alt="Macrocenter"
+            class="retailer-logo retailer-logo--macrocenter"
+            width="1024"
+            height="126"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.migros.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/migros-white.svg"
+            alt="Migros"
+            class="retailer-logo retailer-logo--migros"
+            width="1024"
+            height="204"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.tazedirekt.com/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/tazedirekt-white.svg"
+            alt="Taze Direkt"
+            class="retailer-logo retailer-logo--tazedirekt"
+            width="697"
+            height="306"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.macrocenter.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/macrocenter-white.svg"
+            alt="Macrocenter"
+            class="retailer-logo retailer-logo--macrocenter"
+            width="1024"
+            height="126"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.migros.com.tr/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/migros-white.svg"
+            alt="Migros"
+            class="retailer-logo retailer-logo--migros"
+            width="1024"
+            height="204"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.tazedirekt.com/arama?q=biogurme"
+          target="_blank"
+          class="retailer-link hover:opacity-80 transition-opacity duration-300"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <img
+            src="/images/tazedirekt-white.svg"
+            alt="Taze Direkt"
+            class="retailer-logo retailer-logo--tazedirekt"
+            width="697"
+            height="306"
+            decoding="async"
+          />
+        </a>
       </div>
     </div>
   </div>
