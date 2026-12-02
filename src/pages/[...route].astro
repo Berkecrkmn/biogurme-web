@@ -1,0 +1,21 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ContactPage from '../components/ContactPage.astro';
+import Site from '../layouts/Site.astro';
+import { pages } from '../lib/pages';
+
+const content = import.meta.glob('../content/*.html', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+
+export const getStaticPaths = (() => pages.map(page => ({
+  params: { route: page.path.slice(1, -1) || undefined },
+  props: { page },
+}))) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const contact = page.path === '/iletisim/';
+const markup = content[`../content/${page.file}.html`];
+if (!contact && !markup) throw new Error(`Sayfa içeriği eksik: ${page.path}`);
+---
+<Site page={page}>
+  {contact ? <ContactPage /> : <Fragment set:html={markup} />}
+</Site>

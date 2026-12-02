@@ -1,0 +1,499 @@
+[
+  {
+    "path": "/",
+    "file": "home",
+    "title": "Organik Süt ve Labne",
+    "description": "Bio Gurme’nin organik labne, organik süt ve laktozsuz ürünlerini keşfedin. Gurme tarifleri inceleyin, Bio Gurme satış noktalarını bulun.",
+    "heading": "Organik Sütten Gurme Lezzetler",
+    "lastModified": "2026-07-21T10:42:10+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/kisisel-verilerin-korunmasi-kanunu-aydinlatma-metni/",
+    "file": "kisisel-verilerin-korunmasi-kanunu-aydinlatma-metni",
+    "title": "Kişisel Verilerin Korunması Kanunu Aydınlatma Metni",
+    "description": "Bio Gurme Kişisel Verilerin Korunması Kanunu (KVKK) aydınlatma metnini okuyun.",
+    "heading": "Kişisel Verilerin Korunması Kanunu Aydınlatma Metni",
+    "lastModified": "2026-06-15T08:47:25+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/satis-noktalari/",
+    "file": "satis-noktalari",
+    "title": "Satış Noktaları ve Online Mağazalar",
+    "description": "Bio Gurme organik süt ve labne ürünlerinin satış noktalarını bulun. Macrocenter, Migros ve Taze Direkt’teki ürünlere ulaşın.",
+    "heading": "Bio Gurme’ye ulaşmak çok kolay",
+    "lastModified": "2026-06-12T23:01:19+00:00",
+    "greenHeader": true,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/iletisim/",
+    "file": "iletisim",
+    "title": "Bizimle İletişime Geçin",
+    "description": "Sorularınız, görüşleriniz ve iş birliği talepleriniz için bize yazın.",
+    "heading": "Bizimle İletişime Geçin",
+    "lastModified": "2026-06-19T08:57:57+00:00",
+    "greenHeader": true,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/tarifler/",
+    "file": "tarifler",
+    "title": "Organik Süt ve Labne ile Gurme Tarifler",
+    "description": "Bio Gurme organik süt, labne ve laktozsuz labne ile hazırlanan cheesecake, fırında sütlaç ve salatalık sandalları tariflerini keşfedin.",
+    "heading": "Gurme Tarifler",
+    "lastModified": "2026-06-22T18:51:08+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/urunlerimiz/",
+    "file": "urunlerimiz",
+    "title": "Organik Süt ve Labne Ürünleri",
+    "description": "Bio Gurme organik labne, laktozsuz labne, organik süt ve laktozsuz süt çeşitlerini, içeriklerini ve besin değerlerini keşfedin.",
+    "heading": "Organik sütten gurme lezzetlere",
+    "lastModified": "2026-10-27T21:29:29+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/hakkimizda/",
+    "file": "hakkimizda",
+    "title": "Hakkımızda",
+    "description": "Bio Gurme lezzetlerinin yolculuğu, bu toprağın üreticilerinden özenle toplanan organik sütlerle başlar.",
+    "heading": "Hakkımızda",
+    "lastModified": "2026-10-21T20:37:43+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/hakkimizdabanner-social.jpg",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  {
+    "path": "/sikca-sorulan-sorular/",
+    "file": "sikca-sorulan-sorular",
+    "title": "Sıkça Sorulan Sorular",
+    "description": "Bio Gurme organik süt ve labne ürünleri, laktozsuz seçenekler, organik sertifikalar ve saklama koşulları hakkında sık sorulan sorular.",
+    "heading": "Sıkça Sorulan Sorular",
+    "lastModified": "2026-10-21T20:40:42+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/gunesli-mutfaginda-organik-biogurme-urunleri-social.jpg",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  {
+    "path": "/satis-noktalari/taze-direkt/",
+    "file": "satis-noktalari--taze-direkt",
+    "title": "Taze Direkt",
+    "description": "Bio Gurme organik süt ve labne ürünlerini Taze Direkt satış kanalında keşfedin.",
+    "heading": "Taze Direkt",
+    "lastModified": "2026-06-12T23:01:07+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/tazedirekt-1-social.jpg",
+      "width": 126,
+      "height": 55
+    }
+  },
+  {
+    "path": "/satis-noktalari/migros/",
+    "file": "satis-noktalari--migros",
+    "title": "Migros",
+    "description": "Bio Gurme organik süt ve labne ürünlerini Migros satış kanalında keşfedin.",
+    "heading": "Migros",
+    "lastModified": "2026-06-12T23:01:14+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/migros-1-social.jpg",
+      "width": 164,
+      "height": 30
+    }
+  },
+  {
+    "path": "/satis-noktalari/makro-center/",
+    "file": "satis-noktalari--makro-center",
+    "title": "Makro Center",
+    "description": "Bio Gurme organik süt ve labne ürünlerini Makro Center satış kanalında keşfedin.",
+    "heading": "Makro Center",
+    "lastModified": "2026-06-12T23:01:19+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/macro-1-social.jpg",
+      "width": 216,
+      "height": 28
+    }
+  },
+  {
+    "path": "/sss/bio-gurmenin-farki-nedir/",
+    "file": "sss--bio-gurmenin-farki-nedir",
+    "title": "Bio Gurme’nin farkı nedir?",
+    "description": "Bio Gurme, organik sütün doğallığını özenli üretim anlayışıyla buluşturan bir markadır. Organik üretim standartlarına uygun olarak elde edilen sütler,…",
+    "heading": "Bio Gurme’nin farkı nedir?",
+    "lastModified": "2026-06-23T08:57:46+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/organik-sut-ile-geleneksel-sut-arasindaki-fark-nedir/",
+    "file": "sss--organik-sut-ile-geleneksel-sut-arasindaki-fark-nedir",
+    "title": "Organik süt ile geleneksel süt arasındaki fark nedir?",
+    "description": "Organik süt, organik tarım kurallarına uygun şekilde yetiştirilen ve beslenen hayvanlardan elde edilir. Üretim sürecinin her aşaması izlenebilirlik esasına…",
+    "heading": "Organik süt ile geleneksel süt arasındaki fark nedir?",
+    "lastModified": "2026-06-23T08:57:55+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/bio-gurme-sutleri-nereden-temin-edilmektedir/",
+    "file": "sss--bio-gurme-sutleri-nereden-temin-edilmektedir",
+    "title": "Bio Gurme sütleri nereden temin edilmektedir?",
+    "description": "Ürünlerimizde kullanılan sütler, organik üretim standartlarına uygun faaliyet gösteren ve düzenli olarak denetlenen çiftliklerden temin edilmektedir.",
+    "heading": "Bio Gurme sütleri nereden temin edilmektedir?",
+    "lastModified": "2026-06-23T08:58:12+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/urunlerinizde-gdo-bulunuyor-mu/",
+    "file": "sss--urunlerinizde-gdo-bulunuyor-mu",
+    "title": "Ürünlerinizde GDO bulunuyor mu?",
+    "description": "Hayır. Organik üretim standartları gereği GDO kullanımına izin verilmemektedir.",
+    "heading": "Ürünlerinizde GDO bulunuyor mu?",
+    "lastModified": "2026-06-23T08:58:42+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/bio-gurme-urunlerinde-koruyucu-madde-bulunur-mu/",
+    "file": "sss--bio-gurme-urunlerinde-koruyucu-madde-bulunur-mu",
+    "title": "Bio Gurme ürünlerinde koruyucu madde bulunur mu?",
+    "description": "Bio Gurme sütlerinde koruyucu madde kullanılmaz. Ürünlerimiz, ilgili mevzuata uygun üretim süreçleriyle hazırlanır ve güvenle tüketilebilmesi için gerekli…",
+    "heading": "Bio Gurme ürünlerinde koruyucu madde bulunur mu?",
+    "lastModified": "2026-06-23T08:59:23+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/laktozsuz-labne-nedir/",
+    "file": "sss--laktozsuz-labne-nedir",
+    "title": "Laktozsuz labne nedir?",
+    "description": "Laktozsuz labne, sütte doğal olarak bulunan laktozun parçalanmasıyla elde edilir. Bu sayede laktoz hassasiyeti olan tüketiciler için lezzetli ve pratik bir…",
+    "heading": "Laktozsuz labne nedir?",
+    "lastModified": "2026-06-23T08:59:27+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/cocuklar-bio-gurme-urunlerini-tuketebilir-mi/",
+    "file": "sss--cocuklar-bio-gurme-urunlerini-tuketebilir-mi",
+    "title": "Çocuklar Bio Gurme ürünlerini tüketebilir mi?",
+    "description": "Bio Gurme ürünleri, dengeli ve çeşitli beslenmenin bir parçası olarak farklı yaş gruplarındaki tüketiciler tarafından tercih edilebilir. Özel beslenme…",
+    "heading": "Çocuklar Bio Gurme ürünlerini tüketebilir mi?",
+    "lastModified": "2026-06-23T08:59:36+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/organik-sertifikalarinizi-nereden-gorebilirim/",
+    "file": "sss--organik-sertifikalarinizi-nereden-gorebilirim",
+    "title": "Organik sertifikalarınızı nereden görebilirim?",
+    "description": "Bio Gurme ürünleri, organik tarım mevzuatına uygun olarak üretilmekte ve yetkili kontrol ve sertifikasyon kuruluşları tarafından düzenli olarak…",
+    "heading": "Organik sertifikalarınızı nereden görebilirim?",
+    "lastModified": "2026-06-23T09:00:03+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/bio-gurme-urunlerini-gunluk-beslenmede-nasil-kullanabilirim/",
+    "file": "sss--bio-gurme-urunlerini-gunluk-beslenmede-nasil-kullanabilirim",
+    "title": "Bio Gurme ürünlerini günlük beslenmede nasıl kullanabilirim?",
+    "description": "Bio Gurme ürünleri günün farklı öğünlerinde pratik ve lezzetli seçenekler sunar. Organik sütümüzü kahvaltılarda, kahve tariflerinde veya ara öğünlerde…",
+    "heading": "Bio Gurme ürünlerini günlük beslenmede nasıl kullanabilirim?",
+    "lastModified": "2026-06-23T09:00:12+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/bio-gurme-urunleri-nasil-saklanmalidir/",
+    "file": "sss--bio-gurme-urunleri-nasil-saklanmalidir",
+    "title": "Bio Gurme ürünleri nasıl saklanmalıdır?",
+    "description": "Bio Gurme ürünleri, ambalaj üzerinde belirtilen saklama koşullarına uygun şekilde muhafaza edilmelidir. Ürün açıldıktan sonra buzdolabında saklanmalı,…",
+    "heading": "Bio Gurme ürünleri nasıl saklanmalıdır?",
+    "lastModified": "2026-06-23T09:00:54+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/sss/urunlerinizi-nereden-satin-alabilirim/",
+    "file": "sss--urunlerinizi-nereden-satin-alabilirim",
+    "title": "Ürünlerinizi nereden satın alabilirim?",
+    "description": "Bio Gurme ürünlerini seçili marketlerde, organik ürün satış noktalarında ve anlaşmalı satış kanallarında bulabilirsiniz. Güncel satış noktalarına ulaşmak…",
+    "heading": "Ürünlerinizi nereden satın alabilirim?",
+    "lastModified": "2026-06-23T09:07:52+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/anasayfa-gorsel-4-1-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/tarifler/bio-gurme-organik-labne-ile-limonlu-labneli-cheesecake/",
+    "file": "tarifler--bio-gurme-organik-labne-ile-limonlu-labneli-cheesecake",
+    "title": "Bio Gurme Organik Labne ile Limonlu Labneli Cheesecake",
+    "description": "Ferahlık veren limon aroması ve BioGurme Organik Labne’nin yumuşak kıvamıyla hazırlanan, pişirmeden kolay cheesecake.",
+    "heading": "Bio Gurme Organik Labne ile Limonlu Labneli Cheesecake",
+    "lastModified": "2026-06-22T18:30:26+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/limonlu-labneli-cheesecake-social.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "recipe": {
+      "image": "/images/limonlu-labneli-cheesecake-1672.webp",
+      "yield": "8",
+      "prep": "20",
+      "cook": "240",
+      "ingredients": [
+        "Tabanı için",
+        "2 paket yulaflı veya burçak bisküvi",
+        "80 g eritilmiş tereyağı",
+        "Labneli karışım için",
+        "400 g BioGurme Organik Labne",
+        "200 ml soğuk krema",
+        "¾ su bardağı pudra şekeri",
+        "1 limonun rendelenmiş kabuğu",
+        "2 yemek kaşığı limon suyu",
+        "1 paket vanilin",
+        "1 paket toz jelatin veya 2 yaprak jelatin",
+        "Üzeri için",
+        "Limon dilimleri",
+        "Rendelenmiş limon kabuğu",
+        "Taze meyveler"
+      ],
+      "instructions": [
+        "Bisküvileri rondodan geçirerek un haline getirin. Eritilmiş tereyağıyla karıştırıp kelepçeli kalıbın tabanına bastırarak yayın. Buzdolabında 20 dakika dinlendirin.",
+        "Soğuk kremayı koyulaşana kadar çırpın. Ayrı bir kapta BioGurme Organik Labne, pudra şekeri, limon kabuğu, limon suyu ve vanilini pürüzsüz bir kıvam alana kadar karıştırın.",
+        "Jelatini paket talimatına göre hazırlayın. Labneli karışıma ekleyip karıştırın. Ardından çırpılmış kremayı spatula yardımıyla yavaşça karışıma yedirin.",
+        "Hazırladığınız dolguyu bisküvili tabanın üzerine yayın. Buzdolabında en az 4 saat, mümkünse bir gece dinlendirin."
+      ]
+    }
+  },
+  {
+    "path": "/tarifler/organik-laktozsuz-salatalik-sandallari/",
+    "file": "tarifler--organik-laktozsuz-salatalik-sandallari",
+    "title": "Bio Gurme Organik Laktozsuz Labne ile Labneli Salatalık Sandalları",
+    "description": "Bio Gurme Organik Laktozsuz Labne, taze nane ve dereotuyla fırın kullanmadan hazırlanan, dört kişilik salatalık sandalları tarifi.",
+    "heading": "Bio Gurme Organik Laktozsuz Labne ile Labneli Salatalık Sandalları",
+    "lastModified": "2026-06-22T18:50:38+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/labneli-salatalik-sandallari-social.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "recipe": {
+      "image": "/images/labneli-salatalik-sandallari-1672.webp",
+      "yield": "4",
+      "prep": "15",
+      "ingredients": [
+        "200 g BioGurme Organik Laktozsuz Labne",
+        "2 adet büyük salatalık",
+        "1 yemek kaşığı zeytinyağı",
+        "Birkaç dal dereotu",
+        "Birkaç dal taze nane",
+        "Tuz",
+        "Karabiber",
+        "Üzeri için renkli biber veya nar taneleri (isteğe bağlı)"
+      ],
+      "instructions": [
+        "Salatalıkları uzunlamasına ikiye kesin.",
+        "Bir kaşık yardımıyla orta kısımlarını hafifçe oyarak sandal formu verin.",
+        "Labneyi ince kıyılmış dereotu, nane, zeytinyağı, tuz ve karabiberle karıştırın.",
+        "Hazırladığınız labneli karışımı salatalıkların içine doldurun.",
+        "Üzerlerini nar taneleri, renkli biberler veya taze otlarla süsleyin.",
+        "Servis öncesinde 10 dakika buzdolabında dinlendirin."
+      ]
+    }
+  },
+  {
+    "path": "/tarifler/bio-gurme-organik-sut-ile-firinda-sutlac/",
+    "file": "tarifler--bio-gurme-organik-sut-ile-firinda-sutlac",
+    "title": "Bio Gurme Organik Süt ile Fırında Sütlaç",
+    "description": "BioGurme Organik Süt’ün doğal lezzetiyle hazırlanan, üzeri nar gibi kızarmış klasik bir sütlü tatlı.",
+    "heading": "Bio Gurme Organik Süt ile Fırında Sütlaç",
+    "lastModified": "2026-06-22T18:51:08+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/firinda-sutlac-social.jpg",
+      "width": 1200,
+      "height": 675
+    },
+    "recipe": {
+      "image": "/images/firinda-sutlac-1672.webp",
+      "yield": "7",
+      "prep": "10",
+      "cook": "45",
+      "ingredients": [
+        "1 litre BioGurme Organik Süt",
+        "½ su bardağı pirinç",
+        "1,5 su bardağı su",
+        "¾ su bardağı toz şeker",
+        "2 yemek kaşığı pirinç unu",
+        "½ çay bardağı su",
+        "1 paket vanilin",
+        "Üzeri için tarçın"
+      ],
+      "instructions": [
+        "Pirinci yıkayıp bir tencereye alın. Üzerine 1,5 su bardağı suyu ekleyerek pirinçler yumuşayana kadar pişirin.",
+        "BioGurme Organik Süt’ü tencereye ilave edin ve karıştırarak kaynamaya bırakın. Kaynamaya başladıktan sonra şekeri ekleyin.",
+        "Pirinç ununu yarım çay bardağı suyla pürüzsüz hale gelene kadar karıştırın. Karışıma tenceredeki sıcak sütten birkaç kaşık ekleyip ılıştırdıktan sonra yavaşça tencereye aktarın.",
+        "Karıştırarak 8-10 dakika daha pişirin. Vanilini ekleyip ocaktan alın.",
+        "Sütlacı fırına dayanıklı kaselere paylaştırın. Kaseleri su dolu bir fırın tepsisine yerleştirin. Önceden ısıtılmış 220 derece fırında, üzerleri kızarana kadar pişirin."
+      ]
+    }
+  },
+  {
+    "path": "/urunlerimiz/bio-gurme-organik-labne/",
+    "file": "urunlerimiz--bio-gurme-organik-labne",
+    "title": "Bio Gurme Organik Labne",
+    "description": "Organik sütten gelen yumuşak kıvamı ve dengeli lezzetiyle kahvaltılara, atıştırmalıklara ve tariflere gurme bir dokunuş katar.",
+    "heading": "Bio Gurme Organik Labne",
+    "lastModified": "2026-06-22T09:27:46+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/biogurme-labne-300x270-4-social.jpg",
+      "width": 300,
+      "height": 270
+    },
+    "product": {
+      "sku": "63",
+      "image": "/images/biogurme-labne-300x270-4.webp"
+    }
+  },
+  {
+    "path": "/urunlerimiz/bio-gurme-organik-laktozsuz-labne/",
+    "file": "urunlerimiz--bio-gurme-organik-laktozsuz-labne",
+    "title": "Bio Gurme Organik Laktozsuz Labne",
+    "description": "Laktozsuz yapısıyla daha hafif bir tercih sunarken, organik sütten gelen lezzeti ve kıvamı sofralara taşır.",
+    "heading": "Bio Gurme Organik Laktozsuz Labne",
+    "lastModified": "2026-06-22T09:27:47+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/biogurme-laktoksuz-300x270-4-social.jpg",
+      "width": 300,
+      "height": 270
+    },
+    "product": {
+      "sku": "68",
+      "image": "/images/biogurme-laktoksuz-300x270-4.webp"
+    }
+  },
+  {
+    "path": "/urunlerimiz/bio-gurme-organik-sut/",
+    "file": "urunlerimiz--bio-gurme-organik-sut",
+    "title": "Bio Gurme Organik Süt",
+    "description": "Organik sütten gelen doğal lezzetiyle günün her anına eşlik eder; sade içimden tariflere kadar sofranın temel gurme başlangıcı olur.",
+    "heading": "Bio Gurme Organik Süt",
+    "lastModified": "2026-06-23T09:02:43+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/sut-300x270-5-social.jpg",
+      "width": 300,
+      "height": 270
+    },
+    "product": {
+      "sku": "70",
+      "image": "/images/sut-300x270-5.webp"
+    }
+  },
+  {
+    "path": "/urunlerimiz/bio-gurme-laktozsuz-sut/",
+    "file": "urunlerimiz--bio-gurme-laktozsuz-sut",
+    "title": "Bio Gurme Organik Laktozsuz Süt",
+    "description": "Doğal organik süt lezzetini laktozsuz bir dokunuşla sunar; kahvaltılara, kahvelere ve mutfaktaki yaratıcı tariflere eşlik eder.",
+    "heading": "Bio Gurme Organik Laktozsuz Süt",
+    "lastModified": "2026-10-27T21:29:29+00:00",
+    "greenHeader": false,
+    "image": {
+      "path": "/images/sut-laktozsuz-300x270-1-social.jpg",
+      "width": 300,
+      "height": 270
+    },
+    "product": {
+      "sku": "513",
+      "image": "/images/sut-laktozsuz-300x270-1.webp"
+    }
+  }
+]

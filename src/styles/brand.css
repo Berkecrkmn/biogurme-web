@@ -1,0 +1,128 @@
+/* Dinamik WordPress Menüsü İçin Özel Stiller */
+
+  /* Linklerin varsayılan Tailwind sınıflarının karşılığı */
+  .primary-menu-list li a {
+    position: relative;
+    color: white;
+    filter: drop-shadow(0 4px 3px rgba(0, 0, 0, 0.07));
+    /* drop-shadow-md */
+    transition: all 0.2s ease-in-out;
+    display: inline-block;
+    padding-bottom: 12px;
+    /* Alt görselin sığması için boşluk */
+  }
+
+  @media (min-width: 1024px) {
+    .primary-menu-list li a {
+      font-size: 1rem;
+    }
+
+    /* lg:text-base */
+  }
+
+  /* Hover efekti (Yukarı kayma) */
+  .primary-menu-list li a:hover {
+    transform: translateY(-2px);
+    /* hover:-translate-y-0.5 */
+  }
+
+  /* 72x7px Alt Görsel (Varsayılan olarak görünmez) */
+  .primary-menu-list li a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 72px;
+    height: 7px;
+    /* background-image: url('/images/menu-hover-bottom-image.webp'); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  /* 1. Üzerine gelindiğinde (Hover) görseli göster */
+  .primary-menu-list li a:hover::after {
+    opacity: 1;
+  }
+
+  .primary-menu-list li a::after {
+    background-image: url('/images/menu-hover-bottom-image.webp');
+  }
+
+  /* ==========================================================================
+     SATIŞ NOKTALARI SAYFASI ÖZEL DEĞİŞİKLİKLERİ
+     ========================================================================== */
+
+  .is-satis-noktalari .primary-menu-list li a {
+    color: #005F2D;
+    filter: none;
+    font-weight: 500;
+  }
+
+  .is-satis-noktalari .primary-menu-list li a:hover {
+    color: #004420;
+  }
+
+  .is-satis-noktalari .primary-menu-list li a::after {
+    background-image: url('/images/satis-noktalari-menu-hover-bottom-image.webp');
+  }
+
+  .is-satis-noktalari .primary-menu-list li.current-menu-item a,
+  .is-satis-noktalari .primary-menu-list li.current_page_item a,
+  .is-satis-noktalari .primary-menu-list li.current-menu-ancestor a {
+    font-weight: 700;
+  }
+
+  /* MOBİL MENÜ ÖZEL STİLLERİ */
+  .mobile-menu-list li a {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+    transition: color 0.2s ease;
+  }
+
+  .mobile-menu-list li.current-menu-item a {
+    color: #fff9f2;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+  }
+
+/* Footer */
+    .footer-menu-list li a,
+    .footer-custom-hover {
+        position: relative;
+        display: inline-block;
+        padding-bottom: 12px;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .footer-menu-list li a::after,
+    .footer-custom-hover::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 72px;
+        height: 7px;
+        background-image: url("/images/menu-hover-bottom-image.webp");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .footer-menu-list li a:hover::after,
+    .footer-custom-hover:hover::after {
+        opacity: 1;
+    }
+
+    .footer-menu-list li a:hover,
+    .footer-custom-hover:hover {
+        transform: translateY(-2px);
+    }

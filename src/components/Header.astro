@@ -1,0 +1,54 @@
+---
+interface Props {
+  pathname: string;
+  green?: boolean;
+}
+
+const { pathname, green = false } = Astro.props;
+const menu = [
+  { href: '/hakkimizda/', label: 'Hakkımızda' },
+  { href: '/urunlerimiz/', label: 'Ürünler' },
+  { href: '/tarifler/', label: 'Tarifler' },
+  { href: '/satis-noktalari/', label: 'Nerede Bulurum' },
+  { href: '/sikca-sorulan-sorular/', label: 'SSS' },
+  { href: '/iletisim/', label: 'İletişim' },
+];
+---
+<a class="skip-link" href="#main-content">İçeriğe geç</a>
+<header class:list={['absolute top-0 left-0 w-full z-50 py-4 md:py-6', { 'is-satis-noktalari': green }]}>
+  <div class="container flex items-center justify-between mx-auto px-4">
+    <a href="/" class="block shrink-0 relative z-50" aria-label="Bio Gurme Ana Sayfa">
+      <img src={green ? '/images/biogurme-renkli.svg' : '/images/biogurme_beyaz_2svg.svg'} width="221" height="88" alt="Bio Gurme" class="h-10 md:h-16 w-auto object-contain" decoding="async" />
+    </a>
+    <nav class="hidden md:block" aria-label="Ana menü">
+      <ul class="flex items-center gap-6 lg:gap-8 primary-menu-list text-white">
+        {menu.map(({ href, label }) => (
+          <li class:list={{ 'current-menu-item': pathname === href }}>
+            <a href={href} aria-current={pathname === href ? 'page' : undefined}>{label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <button type="button" id="mobile-menu-trigger" class:list={['block md:hidden transition-transform active:scale-95', green ? 'text-primary' : 'text-white']} aria-label="Menüyü aç" aria-controls="mobile-menu-overlay" aria-expanded="false">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>
+<dialog id="mobile-menu-overlay" class="mobile-menu bg-primary text-white" aria-label="Ana menü">
+  <button type="button" id="mobile-menu-close" class="absolute top-6 right-6 text-white transition-transform active:scale-95" aria-label="Menüyü kapat">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-9 w-9" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+    </svg>
+  </button>
+  <nav aria-label="Mobil menü">
+    <ul class="flex flex-col items-center gap-8 mobile-menu-list">
+      {menu.map(({ href, label }) => (
+        <li class:list={{ 'current-menu-item': pathname === href }}>
+          <a href={href} aria-current={pathname === href ? 'page' : undefined}>{label}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</dialog>

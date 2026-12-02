@@ -1,0 +1,103 @@
+---
+import cities from '../data/cities.json';
+---
+<form class="contact-form" id="contact-form" action="/api/iletisim/" method="post" aria-label="İletişim formu">
+  <div class="contact-grid">
+    <label>
+      <span class="sr-only">Adınız Soyadınız</span>
+      <input type="text" name="contact_form_fullname" placeholder="Adınız Soyadınız" autocomplete="name" required maxlength="120" />
+    </label>
+    <label>
+      <span class="sr-only">Telefon Numaranız</span>
+      <input type="tel" name="contact_form_phonenumber" placeholder="Telefon Numaranız" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="Telefon numaranızı başında +90 olmadan 10 haneli girin." required />
+    </label>
+    <label>
+      <span class="sr-only">E-Posta Adresiniz</span>
+      <input type="email" name="contact_form_email" placeholder="E-Posta Adresiniz" autocomplete="email" required maxlength="254" />
+    </label>
+    <label>
+      <span class="sr-only">Bulunduğunuz Şehir</span>
+      <select name="contact_form_city" autocomplete="address-level1" required>
+        <option value="">Bulunduğunuz Şehir</option>
+        {cities.map(city => <option value={city}>{city}</option>)}
+      </select>
+    </label>
+  </div>
+  <label>
+    <span class="sr-only">Mesajınız</span>
+    <textarea name="contact_form_message" placeholder="Mesajınız" rows="4" maxlength="2000" required></textarea>
+  </label>
+  <div class="contact-footer">
+    <div class="contact-terms">
+      <input type="checkbox" name="contact_form_conditions" id="contact-consent" value="on" required />
+      <label for="contact-consent">Kişisel verilerimin işlenmesine ilişkin <a href="/kisisel-verilerin-korunmasi-kanunu-aydinlatma-metni/">aydınlatma metnini</a> okudum.</label>
+    </div>
+    <button type="submit">GÖNDER</button>
+  </div>
+  <p class="contact-status" role="status" hidden></p>
+</form>
+
+<style>
+  .contact-form { text-align: left; }
+  .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+  input:not([type='checkbox']), select, textarea {
+    display: block;
+    width: 100%;
+    border: none;
+    border-radius: .75rem;
+    background: #deeadf;
+    padding: .85rem 1.1rem;
+    color: #1a5c2e;
+    font-size: .85rem;
+  }
+  input::placeholder, textarea::placeholder, select:invalid { color: #3a7a4a; }
+  textarea { min-height: 140px; resize: vertical; }
+  select {
+    appearance: none;
+    padding-right: 2.5rem;
+    background: #deeadf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath fill='%233b6752' d='M0 0h9L4.5 6z'/%3E%3C/svg%3E") right .85rem center no-repeat;
+  }
+  .contact-footer { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
+  .contact-terms { display: flex; align-items: flex-start; gap: .5rem; }
+  .contact-terms a { color: #005f2d; text-decoration: underline; font-weight: 700; }
+  .contact-terms input { width: 1.2rem; height: 1.2rem; accent-color: #005f2d; flex-shrink: 0; margin-top: .15rem; }
+  button { background: #e03030; color: white; border-radius: 2rem; padding: .8rem 2.2rem; font-weight: 700; cursor: pointer; min-width: 126px; margin: 1rem 1.4rem 0 0; }
+  button:hover { background: #c42525; }
+  button:disabled { opacity: .65; }
+  .contact-status { margin-top: 1rem; color: #8c2020; }
+  .contact-status[data-success] { color: #005f2d; }
+  @media (max-width: 640px) { .contact-footer { flex-wrap: wrap; } }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#contact-form');
+  const status = form?.querySelector<HTMLElement>('.contact-status');
+  const button = form?.querySelector<HTMLButtonElement>('button[type=submit]');
+  if (form && status && button) {
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      status.hidden = false;
+      status.removeAttribute('data-success');
+      status.textContent = 'Mesajınız gönderiliyor…';
+      try {
+        const parameters = new URLSearchParams();
+        for (const [key, value] of new FormData(form)) if (typeof value === 'string') parameters.append(key, value);
+        const response = await fetch(form.action, {
+          method: 'POST', headers: { Accept: 'application/json' }, body: parameters,
+        });
+        const result = await response.json();
+        status.textContent = result.message;
+        if (response.ok) {
+          status.setAttribute('data-success', '');
+          form.reset();
+        }
+      } catch {
+        status.textContent = 'Gönderim sonucu doğrulanamadı. Bize info@biogurme.com.tr adresinden ulaşabilirsiniz.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+</script>

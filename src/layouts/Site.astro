@@ -1,0 +1,59 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { absolute, pageTitle, previewBuild, structuredData, type Page } from '../lib/pages';
+import '../styles/theme.css';
+import '../styles/brand.css';
+import '../styles/site.css';
+
+interface Props {
+  page?: Page;
+}
+
+const { page } = Astro.props;
+const title = page ? pageTitle(page) : 'Sayfa bulunamadı | Bio Gurme';
+const canonical = page && absolute(page.path);
+const socialImage = page && absolute(page.image.path);
+const analyticsId = !previewBuild && import.meta.env.PUBLIC_GA_ID;
+---
+<!doctype html>
+<html lang="tr" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="robots" content={previewBuild || !page ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
+    {page && <>
+      <meta name="description" content={page.description} />
+      <link rel="canonical" href={canonical} />
+      <meta property="og:type" content={page.recipe ? 'article' : 'website'} />
+      <meta property="og:locale" content="tr_TR" />
+      <meta property="og:site_name" content="Bio Gurme" />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={page.description} />
+      <meta property="og:url" content={canonical} />
+      <meta property="og:image" content={socialImage} />
+      <meta property="og:image:width" content={String(page.image.width)} />
+      <meta property="og:image:height" content={String(page.image.height)} />
+      <meta property="og:image:alt" content={page.heading} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={title} />
+      <meta name="twitter:description" content={page.description} />
+      <meta name="twitter:image" content={socialImage} />
+      <script type="application/ld+json" set:html={structuredData(page)} />
+    </>}
+    <link rel="preload" href="/fonts/paytone-one.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/images/cropped-favicon_32px-32x32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/images/cropped-favicon_32px-180x180.png" />
+  </head>
+  <body class="flex flex-col min-h-screen overflow-x-hidden" data-analytics={analyticsId || undefined}>
+    <Header pathname={page?.path ?? ''} green={page?.greenHeader ?? true} />
+    <main id="main-content" class="grow" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import '../scripts/site';
+    </script>
+  </body>
+</html>

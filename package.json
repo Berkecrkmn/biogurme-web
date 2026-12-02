@@ -1,0 +1,27 @@
+{
+  "name": "biogurme-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "start": "node deploy/server.mjs"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "@astrojs/node": "^11.1.15",
+    "astro": "^7.4.14",
+    "cheerio": "^1.2.0",
+    "compression": "^1.8.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.7",
+    "@types/node": "^24.19.4",
+    "typescript": "^5.9.3"
+  }
+}
