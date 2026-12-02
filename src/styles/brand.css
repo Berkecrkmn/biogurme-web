@@ -92,37 +92,40 @@
   }
 
 /* Footer */
-    .footer-menu-list li a,
-    .footer-custom-hover {
-        position: relative;
-        display: inline-block;
-        padding-bottom: 12px;
-        transition: all 0.3s ease-in-out;
-    }
+.bio-footer :is(.footer-menu-list a, .footer-custom-hover) {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  transition: transform 0.2s ease;
+}
 
-    .footer-menu-list li a::after,
-    .footer-custom-hover::after {
-        content: "";
-        position: absolute;
-        bottom: 0;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 72px;
-        height: 7px;
-        background-image: url("/images/menu-hover-bottom-image.webp");
-        background-size: contain;
-        background-repeat: no-repeat;
-        background-position: center;
-        opacity: 0;
-        transition: opacity 0.3s ease;
-    }
+.bio-footer :is(.footer-menu-list a, .footer-custom-hover)::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(100%, 4.5rem);
+  height: 7px;
+  transform: translateX(-50%);
+  background: url('/images/footer-link-underline.svg') center / contain no-repeat;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
 
-    .footer-menu-list li a:hover::after,
-    .footer-custom-hover:hover::after {
-        opacity: 1;
-    }
+.bio-footer :is(.footer-menu-list a, .footer-custom-hover):is(:hover, :focus-visible)::after {
+  opacity: 1;
+}
 
-    .footer-menu-list li a:hover,
-    .footer-custom-hover:hover {
-        transform: translateY(-2px);
-    }
+@media (prefers-reduced-motion: no-preference) {
+  .bio-footer :is(.footer-menu-list a, .footer-custom-hover):hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-footer :is(.footer-menu-list a, .footer-custom-hover),
+  .bio-footer :is(.footer-menu-list a, .footer-custom-hover)::after {
+    transition: none;
+  }
+}
