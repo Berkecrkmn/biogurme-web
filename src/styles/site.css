@@ -109,7 +109,36 @@ body:has(.mobile-menu[open]) { overflow: hidden; }
   .reveal { opacity: 1; translate: none; transition: none; }
 }
 
-.bio-footer { background-color: #e71c24; }
+.bio-footer {
+  --footer-background: #e71c24;
+  background-color: var(--footer-background);
+}
+
+.footer-brand {
+  position: absolute;
+  top: -47px;
+  left: 50%;
+  z-index: 20;
+  width: min(100%, 500px);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.footer-brand svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  fill: var(--footer-background);
+}
+
+.footer-brand img {
+  position: absolute;
+  top: 69.7%;
+  left: 50%;
+  width: 29.6%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
 
 .retailer-track {
   --retailer-gap: clamp(2.25rem, 5vw, 5rem);
