@@ -70,7 +70,6 @@ body:has(.mobile-menu[open]) { overflow: hidden; }
   overflow-x: auto;
   scrollbar-width: none;
   scroll-snap-type: x mandatory;
-  scroll-padding-inline: .5rem;
 }
 
 .product-carousel::-webkit-scrollbar { display: none; }
@@ -88,7 +87,6 @@ body:has(.mobile-menu[open]) { overflow: hidden; }
 }
 
 @media (min-width: 768px) {
-  .product-carousel { scroll-padding-inline: 1rem; }
   .product-track { --visible-slides: 2.4; --product-gap: 30px; }
 }
 

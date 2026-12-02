@@ -38,7 +38,7 @@ import cities from '../data/cities.json';
 </form>
 
 <style>
-  .contact-form { text-align: left; }
+  .contact-form { text-align: left; padding-bottom: 1.25rem; }
   .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1rem; }
   input:not([type='checkbox']), select, textarea {
     display: block;
@@ -49,11 +49,14 @@ import cities from '../data/cities.json';
     padding: .85rem 1.1rem;
     color: #1a5c2e;
     font-size: .85rem;
+    line-height: 1rem;
   }
+  input:not([type="checkbox"]), textarea { font-family: system-ui, sans-serif; }
   input::placeholder, textarea::placeholder, select:invalid { color: #3a7a4a; }
   textarea { min-height: 140px; resize: vertical; }
   select {
     appearance: none;
+    min-height: 45.6px;
     padding-right: 2.5rem;
     background: #deeadf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath fill='%233b6752' d='M0 0h9L4.5 6z'/%3E%3C/svg%3E") right .85rem center no-repeat;
   }
@@ -66,7 +69,11 @@ import cities from '../data/cities.json';
   button:disabled { opacity: .65; }
   .contact-status { margin-top: 1rem; color: #8c2020; }
   .contact-status[data-success] { color: #005f2d; }
-  @media (max-width: 640px) { .contact-footer { flex-wrap: wrap; } }
+  @media (max-width: 640px) {
+    .contact-grid { grid-template-columns: minmax(0, 1fr); }
+    .contact-footer { flex-direction: column; align-items: stretch; }
+    button { width: 100%; margin: 1rem 0 0; }
+  }
 </style>
 
 <script>

@@ -4,7 +4,7 @@ COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
 ARG PREVIEW_SITE=1
-ARG PUBLIC_GA_ID
+ARG PUBLIC_GA_ID=G-3HG2SEYS3H
 ENV ASTRO_TELEMETRY_DISABLED=1
 RUN npm run build
 RUN npm prune --omit=dev
