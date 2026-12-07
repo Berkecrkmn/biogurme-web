@@ -30,7 +30,7 @@ export function structuredData(page: Page) {
     {
       '@type': 'Organization', '@id': organization, name: 'Bio Gurme', url: absolute('/'),
       logo: absolute('/images/biogurme-renkli.svg'), email: 'info@biogurme.com.tr', telephone: '+90 850 377 75 60',
-      sameAs: ['https://www.instagram.com/biogurme/'],
+      sameAs: ['https://www.instagram.com/biogurme/', 'https://www.facebook.com/biogurme.tr'],
     },
     { '@type': 'WebSite', '@id': website, url: absolute('/'), name: 'Bio Gurme', inLanguage: 'tr-TR', publisher: { '@id': organization } },
     {
