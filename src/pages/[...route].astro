@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import ContactPage from '../components/ContactPage.astro';
+import LegalPage from '../components/LegalPage.astro';
 import Site from '../layouts/Site.astro';
 import { pages } from '../lib/pages';
 
@@ -13,9 +14,12 @@ export const getStaticPaths = (() => pages.map(page => ({
 
 const { page } = Astro.props;
 const contact = page.path === '/iletisim/';
+const legal = ['/cerez-politikasi/', '/gizlilik-politikasi/', '/kisisel-verilerin-korunmasi-kanunu-aydinlatma-metni/'].includes(page.path);
 const markup = content[`../content/${page.file}.html`];
 if (!contact && !markup) throw new Error(`Sayfa içeriği eksik: ${page.path}`);
 ---
 <Site page={page}>
-  {contact ? <ContactPage /> : <Fragment set:html={markup} />}
+  {contact ? <ContactPage /> : legal ? (
+    <LegalPage title={page.heading} pathname={page.path}><Fragment set:html={markup} /></LegalPage>
+  ) : <Fragment set:html={markup} />}
 </Site>

@@ -1,6 +1,7 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import CookieConsent from '../components/CookieConsent.astro';
 import { absolute, pageTitle, previewBuild, structuredData, type Page } from '../lib/pages';
 import '../styles/theme.css';
 import '../styles/brand.css';
@@ -52,6 +53,7 @@ const analyticsId = !previewBuild && import.meta.env.PUBLIC_GA_ID;
       <slot />
     </main>
     <Footer />
+    {(analyticsId || previewBuild || import.meta.env.DEV) && <CookieConsent />}
     <script>
       import '../scripts/site';
     </script>

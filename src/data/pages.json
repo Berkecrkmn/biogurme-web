@@ -19,8 +19,36 @@
     "title": "Kişisel Verilerin Korunması Kanunu Aydınlatma Metni",
     "description": "Bio Gurme Kişisel Verilerin Korunması Kanunu (KVKK) aydınlatma metnini okuyun.",
     "heading": "Kişisel Verilerin Korunması Kanunu Aydınlatma Metni",
-    "lastModified": "2026-06-15T08:47:25+00:00",
-    "greenHeader": false,
+    "lastModified": "2026-12-10",
+    "greenHeader": true,
+    "image": {
+      "path": "/images/anasayfa-gorsel-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/gizlilik-politikasi/",
+    "file": "gizlilik-politikasi",
+    "title": "Gizlilik Politikası",
+    "description": "Bio Gurme internet sitesindeki gizlilik uygulamaları, iletişim verileri ve kişisel veri hakları.",
+    "heading": "Gizlilik Politikası",
+    "lastModified": "2026-12-10",
+    "greenHeader": true,
+    "image": {
+      "path": "/images/anasayfa-gorsel-social.jpg",
+      "width": 1200,
+      "height": 667
+    }
+  },
+  {
+    "path": "/cerez-politikasi/",
+    "file": "cerez-politikasi",
+    "title": "Çerez Politikası",
+    "description": "Bio Gurme sitesinde kullanılan çerezler, Google Analytics ve çerez tercihlerinizi değiştirme yolları.",
+    "heading": "Çerez Politikası",
+    "lastModified": "2026-12-10",
+    "greenHeader": true,
     "image": {
       "path": "/images/anasayfa-gorsel-social.jpg",
       "width": 1200,

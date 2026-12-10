@@ -1,0 +1,47 @@
+---
+interface Props {
+  title: string;
+  pathname: string;
+}
+
+const { title, pathname } = Astro.props;
+const sections = [
+  { href: '/kisisel-verilerin-korunmasi-kanunu-aydinlatma-metni/', title: 'KVKK Aydınlatma Metni' },
+  { href: '/gizlilik-politikasi/', title: 'Gizlilik Politikası' },
+  { href: '/cerez-politikasi/', title: 'Çerez Politikası' },
+];
+---
+<article class="legal-page container">
+  <header>
+    <h1>{title}</h1>
+    <p>Son güncelleme <time datetime="2026-12-10">10 Aralık 2026</time></p>
+    <nav aria-label="Yasal metinler">
+      {sections.map(section => (
+        <a href={section.href} aria-current={section.href === pathname ? 'page' : undefined}>{section.title}</a>
+      ))}
+    </nav>
+  </header>
+  <div class="legal-copy">
+    <slot />
+  </div>
+</article>
+
+<style>
+  .legal-page { max-width: 60rem; padding-top: clamp(7rem, 13vw, 10rem); padding-bottom: 7rem; color: #24362b; }
+  h1 { max-width: 21ch; font-size: clamp(2rem, 4.5vw, 3.5rem); line-height: 1.12; color: #005f2d; margin-bottom: .7rem; }
+  header p { color: #47594f; margin-bottom: 1.25rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 2rem; }
+  nav a { padding: .45rem .75rem; border: 1px solid #bdcdc1; border-radius: .5rem; color: #005f2d; font-weight: 700; }
+  nav a[aria-current='page'] { background: #005f2d; border-color: #005f2d; color: white; }
+  .legal-copy { line-height: 1.7; }
+  .legal-copy :global(p) { margin-bottom: .75rem; }
+  .legal-copy :global(h2) { color: #005f2d; font-size: 1.25rem; margin: 1.6rem 0 .4rem; line-height: 1.35; }
+  .legal-copy :global(a), .legal-copy :global(button) { color: #005f2d; font-weight: 700; text-decoration: underline; text-underline-offset: .15em; }
+  .legal-copy :global(button) { cursor: pointer; min-height: 44px; }
+  .legal-copy :global(ul) { list-style: disc; margin: .5rem 0 1rem; padding-inline-start: 1.4rem; }
+  .legal-copy :global(li + li) { margin-top: .3rem; }
+  .legal-copy :global(.legal-table) { max-width: 100%; overflow-x: auto; margin: 1rem 0; }
+  .legal-copy :global(table) { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: .9rem; }
+  .legal-copy :global(th), .legal-copy :global(td) { padding: .65rem .75rem; text-align: left; vertical-align: top; border-bottom: 1px solid #cbd7cd; }
+  .legal-copy :global(th) { color: #005f2d; background: #e6eee5; font-weight: 700; }
+</style>

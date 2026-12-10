@@ -76,22 +76,3 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
   }, { rootMargin: '0px 0px 96px 0px' });
   document.querySelectorAll('.reveal-pending').forEach(element => observer.observe(element));
 }
-
-const analytics = document.body.dataset.analytics;
-if (analytics && /^G-[A-Z0-9]+$/.test(analytics)) {
-  const loadAnalytics = () => {
-    type AnalyticsWindow = Window & { dataLayer: unknown[]; gtag: (...args: unknown[]) => void };
-    const analyticsWindow = window as unknown as AnalyticsWindow;
-    analyticsWindow.dataLayer ||= [];
-    analyticsWindow.gtag = function () { analyticsWindow.dataLayer.push(arguments); };
-    analyticsWindow.gtag('js', new Date());
-    analyticsWindow.gtag('config', analytics);
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(analytics)}`;
-    document.head.append(script);
-  };
-  const schedule = () => window.setTimeout(loadAnalytics, 1200);
-  if (document.readyState === 'complete') schedule();
-  else window.addEventListener('load', schedule, { once: true });
-}

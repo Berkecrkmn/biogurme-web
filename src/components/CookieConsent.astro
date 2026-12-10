@@ -1,0 +1,102 @@
+<section class="cookie-notice" id="cookie-notice" aria-labelledby="cookie-notice-title" hidden>
+  <h2 id="cookie-notice-title">Çerez tercihleriniz</h2>
+  <p>Çerez tercihinizi cihazınızda hatırlıyoruz. Google Analytics’i, sitenin nasıl kullanıldığını ölçmek için yalnızca izninizle çalıştırıyoruz.</p>
+  <a href="/cerez-politikasi/">Çerez Politikası</a>
+  <div class="cookie-actions">
+    <button type="button" data-cookie-choice="denied">Reddet</button>
+    <button type="button" data-cookie-settings aria-haspopup="dialog">Tercihler</button>
+    <button type="button" data-cookie-choice="granted">Kabul et</button>
+  </div>
+</section>
+
+<dialog class="cookie-dialog" id="cookie-settings" aria-labelledby="cookie-settings-title" aria-describedby="cookie-settings-description">
+  <h2 id="cookie-settings-title">Çerez tercihleri</h2>
+  <p id="cookie-settings-description">Analitik çerezlerine izin verip vermeyeceğinizi seçebilirsiniz.</p>
+  <div class="cookie-option">
+    <div><strong>Zorunlu kayıt</strong><p>Seçiminizi tarayıcınızda hatırlar.</p></div>
+    <small>Her zaman etkin</small>
+  </div>
+  <label class="cookie-option">
+    <span><strong>Analitik çerezleri</strong><span>Google Analytics ile ziyaret ve sayfa kullanımını ölçer.</span></span>
+    <input type="checkbox" id="analytics-choice" />
+  </label>
+  <form class="cookie-actions" method="dialog">
+    <button type="submit" value="close">Kapat</button>
+    <button type="submit" value="save">Tercihi kaydet</button>
+  </form>
+</dialog>
+
+<style>
+  .cookie-notice, .cookie-dialog {
+    color: #1b3327;
+    background: #fcf8ef;
+    border: 1px solid #c9d5ca;
+    border-radius: 1.25rem;
+    box-shadow: 0 12px 36px #14291e2b;
+    font-size: .9375rem;
+    line-height: 1.5;
+    padding: 1.25rem;
+  }
+
+  .cookie-notice {
+    position: fixed;
+    z-index: 55;
+    inset-inline-end: max(1rem, env(safe-area-inset-right));
+    inset-block-end: max(1rem, env(safe-area-inset-bottom));
+    width: min(27rem, calc(100% - 2rem));
+    max-height: calc(100dvh - 2rem);
+    overflow: auto;
+  }
+
+  .cookie-dialog {
+    margin: auto;
+    width: min(29rem, calc(100% - 2rem));
+    max-height: calc(100dvh - 2rem);
+    overflow: auto;
+  }
+
+  .cookie-dialog::backdrop { background: #12291cb8; }
+  h2 { color: #005f2d; font-size: 1.25rem; margin-bottom: .4rem; }
+  a { display: inline-block; margin-top: .65rem; color: #005f2d; font-weight: 700; text-decoration: underline; }
+
+  .cookie-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: 1rem;
+  }
+
+  .cookie-actions button {
+    flex: 1 1 auto;
+    padding: .55rem .65rem;
+    min-height: 44px;
+    border: 1px solid #005f2d;
+    border-radius: .65rem;
+    background: #005f2d;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .cookie-actions button:hover { background: #004524; }
+  .cookie-actions button:focus-visible { outline-color: #005f2d; }
+
+  .cookie-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    border-top: 1px solid #c9d5ca;
+    margin-top: .75rem;
+    padding-top: .75rem;
+  }
+
+  .cookie-option strong { display: block; }
+  .cookie-option small { color: #005f2d; text-align: right; }
+  .cookie-option input { flex: 0 0 auto; width: 1.25rem; height: 1.25rem; accent-color: #005f2d; }
+</style>
+
+<script>
+  import '../scripts/cookie-consent';
+</script>
